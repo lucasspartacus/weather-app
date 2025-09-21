@@ -1,16 +1,44 @@
 # weather_app
 
-A new Flutter project.
+:test_tube: Technical Challenge: Olly olly test weather app
 
-## Getting Started
+:desktop_computer: Lucas Spartacus
 
-This project is a starting point for a Flutter application.
+### Project Structure:
 
-A few resources to get you started if this is your first Flutter project:
+- Technologies (Mobile) - Flutter
+- Styling - Material
+- Lottie (flutter_lottie) - For displaying animated weather icons.
+- intl - For formatting dates/times (DateFormat).
+- API available at https://openweathermap.org/api/one-call-3
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### Run Project:
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+First, run the following command to clone the GitHub repository.
+
+```
+git clone https://github.com/lucasspartacus/weather-app.git
+```
+After that, run the command below to download all project dependencies.
+
+```
+flutter pub get
+```
+
+After that, use the command below to run the project.
+```
+flutter run
+```
+Go to your mobile simulator or mobile device.
+
+You can also run the command below to run the project in Chrome, so you don't need any simulator.
+```
+flutter run -d chrome
+```
+
+First, go to the registration screen and register your user name using: name, email (must be in a valid email format), password, and confirm password (must contain at least one uppercase character, special character, number, and at least 8 characters).
+
+Go to the login screen and log in using the registered username (or use the username test. email: email, password: Password@123). The user names are saved in-memory DB.
+
+On the main screen, you will see the temperature of your location, your current location, the minimum and maximum temperatures for the day, and the temperatures for the next few days. You can also switch between Celsius and Fahrenheit. The background and animation change according to the main weather, in addition the text with the temperature changes color depending on the current temperature value.
+
