@@ -42,3 +42,7 @@ Go to the login screen and log in using the registered username (or use the user
 
 On the main screen, you will see the temperature of your location, your current location, the minimum and maximum temperatures for the day, and the temperatures for the next few days. You can also switch between Celsius and Fahrenheit. The background and animation change according to the main weather, in addition the text with the temperature changes color depending on the current temperature value.
 
+<div align="center"> 
+<img width="305" height="627" alt="Image" src="https://github.com/user-attachments/assets/9108251c-8522-4f28-bf75-4ed710524912" />
+</div>
+
