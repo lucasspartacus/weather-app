@@ -36,7 +36,7 @@ You can also run the command below to run the project in Chrome, so you don't ne
 flutter run -d chrome
 ```
 
-First, go to the registration screen and register your user name using: name, email (must be in a valid email format), password, and confirm password (must contain at least one uppercase character, special character, number, and at least 8 characters).
+First, go to the registration screen and register your user name using: name, email (must be in a valid email format), password, and confirm password (must contain at least one uppercase character, special character, number, and at least 8 characters). A toast confirming user registration is triggered.
 
 Go to the login screen and log in using the registered username (or use the username test. email: email, password: Password@123). The user names are saved in-memory DB.
 
